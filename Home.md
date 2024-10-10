@@ -101,3 +101,26 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 |                                 | 4. O sistema informa o saldo atual. Caso de Uso é encerrado.              |
 
 
+## 2. Projeto Orientado a Objetos
+
+### 2.1 Diagrama de Classes Principal
+
+[Fluxo 1](https://github.com/Gianmbraga/Source-Code-Inspection_Fork/blob/master/ImagesTicketMachineFlux/fluxo2.1.png)
+
+### 2.2 Diagrama de Classes de Interação
+
+[fluxo 2](https://github.com/Gianmbraga/Source-Code-Inspection_Fork/blob/master/ImagesTicketMachineFlux/fluxo2.2.png)
+
+### 2.3 Diagrama de Sequência – Inserir dinheiro
+
+[Fluxo 3](https://github.com/Gianmbraga/Source-Code-Inspection_Fork/blob/master/ImagesTicketMachineFlux/Fluxo2.3.png)
+
+### 2.4 Diagrama de Sequência – Solicitar bilhete
+
+[Fluxo 4](https://github.com/Gianmbraga/Source-Code-Inspection_Fork/blob/master/ImagesTicketMachineFlux/fluxo2.4.png)
+
+### 2.5 Diagrama de Sequência – Solicitar troco
+
+[Fluxo 5](https://github.com/Gianmbraga/Source-Code-Inspection_Fork/blob/master/ImagesTicketMachineFlux/Fluxo2.5.png)
+
+É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
