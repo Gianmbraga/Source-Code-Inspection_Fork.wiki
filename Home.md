@@ -1,5 +1,8 @@
 # TICKET MACHINE
 
+* Gianpietro Braga 22.121.054-5
+* Lucca Kirsten da Costa 22.121.121-2
+
 **Autor**: Calebe de Paula Bianchini
 
 ## 1. Requisitos
